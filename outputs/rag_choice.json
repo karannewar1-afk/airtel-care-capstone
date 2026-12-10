@@ -1,0 +1,11 @@
+{
+  "strategy": "article",
+  "k": 3,
+  "threshold": 0.3,
+  "hit_at_1_article": 21,
+  "hit_at_1_article_share": 0.7,
+  "hit_at_1_window": 22,
+  "hit_at_1_window_share": 0.7333,
+  "chunks_article": 16,
+  "chunks_window": 44
+}

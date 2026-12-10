@@ -1,0 +1,6 @@
+test_id,description,statistic,df,p_value,decision
+T1,one-sample: mean resolution time is 24 hours,7.304176284104437,3491,3.439193180555653e-13,reject_H0
+T2,two-sample: weekday vs weekend mean resolution time,-1.3413185632874687,3490,0.17990432259572048,fail_to_reject_H0
+T3,paired: mean difference before - after is 0,4.818961631162931,29,4.194968268798839e-05,reject_H0
+T4,ANOVA: equal mean resolution time in four metro cities,12.381246932660217,3,4.963926223229926e-08,reject_H0
+T5,chi-square: channel mix does not depend on city,42.39083903174848,6,1.53930138850566e-07,reject_H0
